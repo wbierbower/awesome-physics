@@ -48,6 +48,8 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [Scivra](https://scivra.com/) - Interactive 3D science labs for high school (physics, chemistry, biology, Earth and environmental science), aligned with NGSS/AP/NY Regents; free to try in the browser with no account or download
 * [simbody](https://github.com/simbody/simbody) - High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems like vehicles, robots, and the human skeleton
 
+- [Abaqus Agent](https://github.com/Tomsabay/abaqus_agent) - Autonomous finite-element analysis (FEA) workbench, MCP server, silent-failure `.inp/.msg` preflight checker, and zero-install 3D stress playground for Abaqus.
+
 ### Fluid Mechanics
 
 * [fluid-engine-dev](https://github.com/doyubkim/fluid-engine-dev) - Fluid simulation engine for computer graphics applications
