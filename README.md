@@ -152,6 +152,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [space-atlas](https://github.com/saramjh/space_atlas_student) - free browser-based interactive astronomy concept models for Moon phases, Earth seasons, and cosmic scale
 * [sunpy](https://github.com/sunpy/sunpy) - an open-source Python library for solar physics data analysis
 * [Mzu-3D-Solar-System--Interactive-Solar-System-Simulator](https://github.com/sweesama/Mzu-3D-Solar-System--Interactive-Solar-System-Simulator) - Browser-based Three.js 3D solar system visualization (Sun and eight planets) with a true-scale toggle and real orbital periods; educational, not an ephemeris
+* [Nudge It Early](https://artigram.cafeboon.com/p/4ph4uhj) - Free browser game where you deflect invented asteroids with timed pushes, using Kepler orbit physics
 
 ## Geophysics
 
