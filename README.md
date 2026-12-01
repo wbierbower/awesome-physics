@@ -65,6 +65,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ### Physics Calculators
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
+* [myonlinetools.top Interactive STEM & Physics Lab](https://myonlinetools.top/collections/interactive-stem-and-audio-lab/) - Curated collection of browser-local open-source physics & STEM simulations (SPH fluid dynamics, quantum circuits, Bloch sphere, rocket orbits, Chladni cymatics, and pendulum physics) running in isolated sandboxes with full upstream attribution.
 
 ## Waves and Acoustics
 
