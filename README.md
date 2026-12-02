@@ -33,6 +33,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 ### Rigid Bodies and Physics Engines
 
+* [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Browser-based physics bridge-building simulation with timber, rope, iron, and steel trusses, live stress color visualization, slow-motion failure replay, 60 railway levels, sandbox, and editor; free to play in the browser with no sign-up or install
 * [bullet3](https://github.com/bulletphysics/bullet3) - real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning
 * [cannon.js](https://github.com/schteppe/cannon.js) - A lightweight 3D physics engine written in JavaScript
 * [matter-js](https://github.com/liabru/matter-js) - A 2D rigid body physics engine for the web
