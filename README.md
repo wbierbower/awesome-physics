@@ -86,6 +86,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [cantera](https://github.com/Cantera/cantera) - A chemical kinetics, thermodynamics, and transport tool suite
 * [CoolProp](https://github.com/CoolProp/CoolProp) - Thermophysical properties for the masses
 * [RMG-Py](https://github.com/ReactionMechanismGenerator/RMG-Py) - Python version of the amazing Reaction Mechanism Generator
+* [safetycodeprep-trade-formulas](https://github.com/bianhai-111/safetycodeprep-trade-formulas) - Zero-dependency Python and Node.js library for ASHRAE R-717 ammonia saturation P-T thermodynamics, superheat/subcooling, PSIA compression ratios, and ASME boiler steam/head calculations
 * [thermo](https://github.com/CalebBell/thermo) - Thermodynamics, phase equilibria, transport properties and chemical database component of Chemical Engineering Design Library (ChEDL)
 * [thermopy](https://github.com/guillemborrell/thermopy) - A python library for thermodynamics
 
