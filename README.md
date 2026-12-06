@@ -80,6 +80,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ### Sound
 
 * [python-acoustics](https://github.com/python-acoustics/python-acoustics) - A Python library aimed at acousticians
+* [Audio Visualizer Online](https://audiovisualizeronline.com/) - Free, client-side browser real-time FFT spectrogram, waveform, and LUFS loudness meter running locally via WebGL2 and WebAudio (zero uploads, companion MIT starter: [webcodecs-audio-visualizer-starter](https://github.com/soler-yang/webcodecs-audio-visualizer-starter)).
 
 ## Thermodynamics
 
