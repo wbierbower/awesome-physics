@@ -55,6 +55,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pysph](https://github.com/benma/pysph) - SPH fluid simulation with advanced screen space fluid rendering, using pyopengl and pyopencl
 * [DualSPHysics](https://github.com/DualSPHysics/DualSPHysics) - C++/CUDA/OpenMP based Smoothed Particle Hydrodynamics (SPH) solver
 * [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Thermo-fluid network solver for pipe flow, heat transfer, real fluids and two-phase flow, usable from a no-install browser UI or from Python (`pip install openflume`)
+* [Tunnel-Taught](https://github.com/zuhalsicim/tunnel-taught) - Open-source 2D/3D lattice Boltzmann wind tunnel (NVIDIA Warp + interactive WebGPU browser twin) validated against Schäfer and Turek (1996), with a 42-designer aerodynamic benchmark
 
 ### Gravity
 
