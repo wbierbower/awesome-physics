@@ -145,6 +145,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 ## Astrophysics
 
+* [Arcosmos](https://github.com/Arcvos/arcosmos) - open-source API with Python and TypeScript SDKs for star, exoplanet and Gaia data from SIMBAD, Gaia and the NASA Exoplanet Archive, keeping every value's uncertainty and source
 * [astropy](https://github.com/astropy/astropy) - intended to contain much of the core functionality and some common tools needed for performing astronomy and astrophysics with Python
 * [gala](https://github.com/adrn/gala) - Galactic and gravitational dynamics in Python
 * [galpy](http://galpy.readthedocs.io/en/latest/) - Galactic Dynamics in python
