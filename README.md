@@ -106,6 +106,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [scikit-spectra](https://github.com/hugadams/scikit-spectra) - A python pandas-based toolkit for explorative spectroscopy, in particular UVVis spectroscopic data
 * [scuff-em](https://github.com/HomerReid/scuff-em) - computational physics suite for boundary-element analysis of electromagnetic scattering, fluctuation-induced phenomena, nanophotonics, RF device engineering, electrostatics, and more
 * [spirit](https://github.com/spirit-code/spirit) - Optimizations and Dynamics Framework for atomistic Spin systems
+* [Wi-Fi Signal Lab](https://github.com/mm7382/pec-ai-agent-training/tree/main/wifi-lab) - Interactive browser lab for comparing estimated indoor Wi-Fi signal strength at 2.4 and 5 GHz, wall materials, and router placement; educational simulation, not a field measurement.
 
 ## Optics
 
