@@ -118,6 +118,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pyRT](https://github.com/martinchristen/pyRT) - a raytracer/image generator for Python
 * [rayopt](https://github.com/jordens/rayopt) - Python optics and lens design, raytracing
 * [raysect](https://github.com/raysect/source) - A ray-tracing framework for optical/non-optical physics simulations
+* [DXZ Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators) - Open-source engineering calculators for inverse-square LED illuminance and DC harness voltage drop.
 
 ## Relativity
 
