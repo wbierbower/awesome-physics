@@ -65,6 +65,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ### Physics Calculators
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
+* [Lab Data Plotter](https://github.com/tudorel-gps/lab-data-plotter) - Free, open-source browser tool for lab measurements: least-squares fits with uncertainties, plots and printable millimetre graph-paper guides ([live](https://lab.tefitzco.com))
 
 ## Waves and Acoustics
 
