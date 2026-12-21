@@ -80,6 +80,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ### Sound
 
 * [python-acoustics](https://github.com/python-acoustics/python-acoustics) - A Python library aimed at acousticians
+* [Tefitzco Signal](https://github.com/tudorel-gps/tefitzco-signal) - Free, open-source browser tool that turns oscilloscope CSV and WAV captures into measurements, a spectrum and report-ready plots ([live](https://tefitzco-signal.pages.dev))
 
 ## Thermodynamics
 
