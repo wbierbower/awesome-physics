@@ -122,6 +122,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ## Relativity
 
 * [OpenRelativity](https://github.com/MITGameLab/OpenRelativity) - An open source framework to add the effects of traveling at relativistic speeds to visualizations or games
+* [tensorproof](https://github.com/RakTikoo/tensorproof) - A Python library for auditing the classical energy conditions (NEC, WEC, SEC, DEC) in GR spacetimes: orthonormal frames, Hawking-Ellis spectrum margins, Einstein tensor, arbitrary-precision stress-energy reads, and a margin-variation cell certificate
 * [TFG](https://github.com/agarciamontoro/TFG) - General Relativity massively parallel raytracer
 
 ## Quantum Physics
