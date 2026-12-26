@@ -105,6 +105,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [scikit-rf](https://github.com/scikit-rf/scikit-rf) - RF and Microwave Engineering Scikit
 * [scikit-spectra](https://github.com/hugadams/scikit-spectra) - A python pandas-based toolkit for explorative spectroscopy, in particular UVVis spectroscopic data
 * [scuff-em](https://github.com/HomerReid/scuff-em) - computational physics suite for boundary-element analysis of electromagnetic scattering, fluctuation-induced phenomena, nanophotonics, RF device engineering, electrostatics, and more
+* [Electricity from first principles](https://sidechair.io/courses/electricity/) - Interactive 3D course in the browser that goes from timing a moving bead to a first circuit, with labeled parts to tap and explore
 * [spirit](https://github.com/spirit-code/spirit) - Optimizations and Dynamics Framework for atomistic Spin systems
 
 ## Optics
