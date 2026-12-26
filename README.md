@@ -65,6 +65,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ### Physics Calculators
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
+* [CalculatorLib](https://calculatorlib.com/category/physics-engineering-calculator) - 1,200+ free physics and engineering calculators (kinematics, energy, electricity, optics and more) that run in the browser
 
 ## Waves and Acoustics
 
