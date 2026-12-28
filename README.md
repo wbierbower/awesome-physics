@@ -55,11 +55,13 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pysph](https://github.com/benma/pysph) - SPH fluid simulation with advanced screen space fluid rendering, using pyopengl and pyopencl
 * [DualSPHysics](https://github.com/DualSPHysics/DualSPHysics) - C++/CUDA/OpenMP based Smoothed Particle Hydrodynamics (SPH) solver
 * [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Thermo-fluid network solver for pipe flow, heat transfer, real fluids and two-phase flow, usable from a no-install browser UI or from Python (`pip install openflume`)
+* [OpenWorldLab Wind Tunnel](https://openworldlab.org/fun/wind-tunnel) - Free browser-based 2D flow lab using the lattice Boltzmann method. Draw an obstacle or pick a body, set the Reynolds number and chart lift, drag and Strouhal number
 
 ### Gravity
 
 * [Gravity-Simulator](https://github.com/HermannBjorgvin/Gravity-Simulator) - A 2D newtonian gravity simulator in JS
 * [Gravisim](https://github.com/bcamp1/Gravisim) - A universal gravity simulator written using rust_sdl2
+* [OpenWorldLab Universe Simulator](https://openworldlab.org/fun/gravity) - Free browser-based gravity simulator that starts the Solar System from NASA JPL mean orbital elements, with Newtonian or relativistic gravity, editable orbits and a choice of integrators
 * [pycbc](https://github.com/ligo-cbc/pycbc) - Analyze gravitational-wave data, find signals, and study their parameters
 
 ### Physics Calculators
@@ -98,6 +100,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [meep](https://github.com/stevengj/meep) - Free finite-difference time-domain (FDTD) software for electromagnetic simulations
 * [openEMS](https://github.com/thliebig/openEMS) - A free and open-source electromagnetic field solver using the EC-FDTD method
 * [openmeeg](https://github.com/openmeeg/openmeeg) - A C++ package for low-frequency bio-electromagnetism solving forward problems in the field of EEG and MEG
+* [OpenWorldLab Electromagnetism Lab](https://openworldlab.org/fun/electromagnetism) - Free browser-based field lab in SI units. Place charges, currents and magnets, launch particles, drive antennas and compare readings with theory
 * [PlasmaPy](https://github.com/PlasmaPy/PlasmaPy) - A community developed python package for plasma physics in the very early stages of development.
 * [radis](https://github.com/radis/radis) - A nonequilibrium Radiative Solver for infrared molecular spectra
 * [scattpy](https://github.com/ScattPy/scikits.scattpy) - Light Scattering Methods for Python
@@ -112,6 +115,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [euclider](https://github.com/Limeth/euclider) - A higher-dimensional "non-euclidean" ray tracing prototype written in Rust
 * [lightpipes](https://github.com/opticspy/lightpipes) - Simulations of optical phenomena where diffraction is essential
 * [odak](https://github.com/kunguz/odak) - A fundamental library for scientific computing in optical sciences.
+* [OpenWorldLab Laser Lab](https://openworldlab.org/fun/laser-lab) - Free browser-based optical table with Gaussian beams, polarisation, interferometers, Fresnel diffraction and laser cavities
 * [opticspy](https://github.com/Sterncat/opticspy) - A python module for optics applications
 * [poppy](https://github.com/mperrin/poppy) - Physical Optics Propagation in Python
 * [PhotonCalc](https://github.com/NarwhalThePong/photoncalc) - Browser calculators for photonics: Gaussian beams, ring resonators, QPM poling, Sellmeier dispersion
