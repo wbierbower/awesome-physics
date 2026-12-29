@@ -115,6 +115,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [opticspy](https://github.com/Sterncat/opticspy) - A python module for optics applications
 * [poppy](https://github.com/mperrin/poppy) - Physical Optics Propagation in Python
 * [PhotonCalc](https://github.com/NarwhalThePong/photoncalc) - Browser calculators for photonics: Gaussian beams, ring resonators, QPM poling, Sellmeier dispersion
+* [photonics-engineering-tools](https://github.com/omniwavelength/photonics-engineering-tools) - Zero-dependency Python laser and fiber-link calculators (pulsed peak power, linewidth/coherence, dBm power budgets) with RS232/SCPI examples
 * [pyRT](https://github.com/martinchristen/pyRT) - a raytracer/image generator for Python
 * [rayopt](https://github.com/jordens/rayopt) - Python optics and lens design, raytracing
 * [raysect](https://github.com/raysect/source) - A ray-tracing framework for optical/non-optical physics simulations
