@@ -35,6 +35,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 * [bullet3](https://github.com/bulletphysics/bullet3) - real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning
 * [cannon.js](https://github.com/schteppe/cannon.js) - A lightweight 3D physics engine written in JavaScript
+* [Fun Physics Lab](https://play.google.com/store/apps/details?id=com.daeilsattic.physicslab) - Storybook 2D physics sandbox with 16 drawing tools (water, sand, jelly, cloth, fire, wind, magnets) and 120 goal-based labs; free on Android and iOS, works offline, 130 languages
 * [matter-js](https://github.com/liabru/matter-js) - A 2D rigid body physics engine for the web
 * [mujoco-py](https://github.com/openai/mujoco-py) - A physics engine for detailed, efficient rigid body simulations with contacts
 * [myphysicslab](https://github.com/myphysicslab/myphysicslab) - provides JavaScript classes to build real-time interactive animated physics simulations
