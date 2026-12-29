@@ -64,6 +64,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 ### Physics Calculators
 
+* [Benchplot](https://github.com/MarkCNathan/benchplot) - Offline browser tool for fitting physics lab measurements and inspecting residuals in pendulum, spring and circuit experiments
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
 
 ## Waves and Acoustics
