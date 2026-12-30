@@ -45,6 +45,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics) - A library for the physically-based simulation of rigid bodies, deformable solids and fluids
 * [pydy](https://github.com/pydy/pydy) - Multibody dynamics tool kit
 * [pymunk](https://github.com/viblo/pymunk) - A easy-to-use pythonic 2d physics library
+* [Reify](https://github.com/reify-engine/reify) - Deterministic C++23 3D simulation and game engine with `0-bit` cross-ISA (`x86_64`/`ARM64`) JoltPhysics replay parity, `0`-`libm` simulation math, and a `149 KB` (`47 KB` gzipped) browser WASM32 ballistic playground
 * [Scivra](https://scivra.com/) - Interactive 3D science labs for high school (physics, chemistry, biology, Earth and environmental science), aligned with NGSS/AP/NY Regents; free to try in the browser with no account or download
 * [simbody](https://github.com/simbody/simbody) - High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems like vehicles, robots, and the human skeleton
 
