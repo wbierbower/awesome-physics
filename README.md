@@ -110,6 +110,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ## Optics
 
 * [euclider](https://github.com/Limeth/euclider) - A higher-dimensional "non-euclidean" ray tracing prototype written in Rust
+* [FringeLab](https://github.com/luyan3/fringe-lab) - Browser simulation of an on-chip Fourier transform spectrometer with adjustable phase errors, noise and regularization
 * [lightpipes](https://github.com/opticspy/lightpipes) - Simulations of optical phenomena where diffraction is essential
 * [odak](https://github.com/kunguz/odak) - A fundamental library for scientific computing in optical sciences.
 * [opticspy](https://github.com/Sterncat/opticspy) - A python module for optics applications
