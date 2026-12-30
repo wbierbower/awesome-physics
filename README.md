@@ -123,6 +123,8 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 * [OpenRelativity](https://github.com/MITGameLab/OpenRelativity) - An open source framework to add the effects of traveling at relativistic speeds to visualizations or games
 * [TFG](https://github.com/agarciamontoro/TFG) - General Relativity massively parallel raytracer
+* [PhysResearch](https://github.com/MS-AGI/PhysResearch) - Open-source Python framework for theoretical and computational physics, supporting LaTeX/tensor equations, variational calculus, neural and classical PDE solvers, and conservation-law verification.
+
 
 ## Quantum Physics
 
