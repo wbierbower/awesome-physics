@@ -118,6 +118,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pyRT](https://github.com/martinchristen/pyRT) - a raytracer/image generator for Python
 * [rayopt](https://github.com/jordens/rayopt) - Python optics and lens design, raytracing
 * [raysect](https://github.com/raysect/source) - A ray-tracing framework for optical/non-optical physics simulations
+* [Sun Pillar](https://github.com/astronomer-alkor/sun-pillar) - WebGL simulation of how the tilt of ice crystals affects the height of a sun pillar
 
 ## Relativity
 
