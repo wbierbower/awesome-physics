@@ -55,6 +55,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pysph](https://github.com/benma/pysph) - SPH fluid simulation with advanced screen space fluid rendering, using pyopengl and pyopencl
 * [DualSPHysics](https://github.com/DualSPHysics/DualSPHysics) - C++/CUDA/OpenMP based Smoothed Particle Hydrodynamics (SPH) solver
 * [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Thermo-fluid network solver for pipe flow, heat transfer, real fluids and two-phase flow, usable from a no-install browser UI or from Python (`pip install openflume`)
+* [steer-the-wake](https://github.com/Kursat6155/steer-the-wake) - Wind farm wake steering model in Python with a browser simulation: turn turbines, bend their wakes and see the farm power change
 
 ### Gravity
 
