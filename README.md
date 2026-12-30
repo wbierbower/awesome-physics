@@ -110,6 +110,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ## Optics
 
 * [euclider](https://github.com/Limeth/euclider) - A higher-dimensional "non-euclidean" ray tracing prototype written in Rust
+* [FótonLab](https://fotonlab.com.br/en/lab/optics-and-light/) - Free browser simulations of light (refraction, lenses, interference, photoelectric effect, lasers), in English and Portuguese, no account needed
 * [lightpipes](https://github.com/opticspy/lightpipes) - Simulations of optical phenomena where diffraction is essential
 * [odak](https://github.com/kunguz/odak) - A fundamental library for scientific computing in optical sciences.
 * [opticspy](https://github.com/Sterncat/opticspy) - A python module for optics applications
