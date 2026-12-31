@@ -73,6 +73,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 ### Mechanical Waves
 
+* [Chladni Plate Simulator](https://shabsand.github.io/chladni-plate-simulator/) - Browser simulation of sand settling on the still lines of a vibrating square plate, using the textbook approximation
 * [pyrocko](https://github.com/pyrocko/pyrocko) - A seismology toolkit for Python
 * [sw4](https://github.com/geodynamics/sw4) - 3-D seismic modeling
 * [webgl-ripples](https://github.com/m-ender/webgl-ripples) - A physically realistic real-time simulation of (transversal) 2D waves in WebGL
