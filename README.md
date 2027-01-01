@@ -46,6 +46,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pydy](https://github.com/pydy/pydy) - Multibody dynamics tool kit
 * [pymunk](https://github.com/viblo/pymunk) - A easy-to-use pythonic 2d physics library
 * [Scivra](https://scivra.com/) - Interactive 3D science labs for high school (physics, chemistry, biology, Earth and environmental science), aligned with NGSS/AP/NY Regents; free to try in the browser with no account or download
+* [Wuzhu Interactive Physics Labs](https://github.com/wuzhu2026/wuzhu2026.github.io) - Over 100 zero-dependency, single-file browser physics and math simulations (mechanics, electromagnetism, relativity, optics, and thermodynamics); free to run online or offline with no build step
 * [simbody](https://github.com/simbody/simbody) - High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems like vehicles, robots, and the human skeleton
 
 ### Fluid Mechanics
