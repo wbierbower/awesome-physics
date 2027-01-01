@@ -123,6 +123,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 * [OpenRelativity](https://github.com/MITGameLab/OpenRelativity) - An open source framework to add the effects of traveling at relativistic speeds to visualizations or games
 * [TFG](https://github.com/agarciamontoro/TFG) - General Relativity massively parallel raytracer
+* [KUNCES // LAB](https://github.com/kunces-boop/kunces-boop) - Free interactive physics laboratories in the browser: a Kerr black hole ray tracer, quantum optics bench and high-resolution spectrometer, with images and readouts computed from the underlying models
 
 ## Quantum Physics
 
