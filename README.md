@@ -66,6 +66,10 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
 
+* [Joule to Calorie Converter](https://jouletocalorie.online/) - Free web calculator converting joules and calories both ways across thermochemical, International Table and food kilocalorie standards, with formula shown.
+
+
+
 ## Waves and Acoustics
 
 * [Mechanical Waves](#mechanical-waves)
