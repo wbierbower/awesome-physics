@@ -56,6 +56,8 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [DualSPHysics](https://github.com/DualSPHysics/DualSPHysics) - C++/CUDA/OpenMP based Smoothed Particle Hydrodynamics (SPH) solver
 * [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Thermo-fluid network solver for pipe flow, heat transfer, real fluids and two-phase flow, usable from a no-install browser UI or from Python (`pip install openflume`)
 
+* [QuartToLiter](https://quarttoliter.com/) - Volume unit converter for US liquid, US dry and Imperial quarts to liters, with reverse conversion and chart.
+
 ### Gravity
 
 * [Gravity-Simulator](https://github.com/HermannBjorgvin/Gravity-Simulator) - A 2D newtonian gravity simulator in JS
