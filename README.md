@@ -65,6 +65,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 ### Physics Calculators
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
+*  [PSI to Bar Pressure Converter](https://psitobar.online/) - Free browser calculator converting PSI and bar in both directions with NIST SP 811 constants, gauge/absolute/differential modes, and kPa/MPa equivalents
 
 ## Waves and Acoustics
 
