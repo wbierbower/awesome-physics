@@ -66,6 +66,8 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
 
+* [Pascal to Bar Converter](https://pascaltobar.online/) - Converts Pascal to bar exactly (1 bar = 100,000 Pa), with MPa, kPa, hPa, mbar, atm and PSI equivalents.
+
 ## Waves and Acoustics
 
 * [Mechanical Waves](#mechanical-waves)
