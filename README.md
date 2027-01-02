@@ -63,6 +63,7 @@ Please take a quick look at the [contribution guidelines](./CONTRIBUTING.md) fir
 * [pycbc](https://github.com/ligo-cbc/pycbc) - Analyze gravitational-wave data, find signals, and study their parameters
 
 ### Physics Calculators
+* [Pool Volume Calculator](https://poolvolumecalculator.site/) - Free fluid-volume calculator using pool geometry and average water depth, in gallons, litres and cubic metres
 
 * [Calculator Physics](https://calculatorphysics.com/) - Free physics calculators covering mechanics, electricity, optics and other fundamental physics concepts
 
